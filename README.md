@@ -15,4 +15,4 @@ Raw data and outputs are archived on figshare: https://figshare.com/s/b49afc55c4
 
 ## Citation
 
-If you use this code, please cite: [your publication citation](https://www.nature.com/articles/s41598-026-43055-0)
+If you use this code, please cite: https://www.nature.com/articles/s41598-026-43055-0
