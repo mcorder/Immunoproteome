@@ -11,8 +11,8 @@ This repository contains R Markdown analysis scripts and their knitted HTML repo
 
 ## Data
 
-Raw data and outputs are archived on figshare: [https://figshare.com/s/b49afc55c401b6602358]
+Raw data and outputs are archived on figshare: https://figshare.com/s/b49afc55c401b6602358
 
 ## Citation
 
-If you use this code, please cite: [[your publication citation](https://www.nature.com/articles/s41598-026-43055-0)]
+If you use this code, please cite: [your publication citation](https://www.nature.com/articles/s41598-026-43055-0)
